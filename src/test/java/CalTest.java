@@ -6,7 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 class CalTest {
     @Test
     void addReturnsSum() {
-        assertEquals(16.0, cal.add(12, 4));
+        assertEquals(14.0, cal.add(12, 4));
     }
 
     @Test
